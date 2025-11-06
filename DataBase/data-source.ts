@@ -14,6 +14,7 @@ export const dataSourceOptions:DataSourceOptions={
     migrations:['dist/DB/migrations/*{.ts,.js}'],
     synchronize:true,
     logging:false,
+    ssl: process.env.NODE_ENV === 'production' ? { rejectUnauthorized: false } : false,
 }
 
 const dataSource = new DataSource(dataSourceOptions);

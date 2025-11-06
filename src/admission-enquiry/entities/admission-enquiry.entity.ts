@@ -22,6 +22,7 @@ import { Entity, PrimaryGeneratedColumn, Column } from 'typeorm';
 
 @Entity('admissionEnquiry')
 export class AdmissionEnquiryEntity {
+  
   @PrimaryGeneratedColumn()
   id: number;
 

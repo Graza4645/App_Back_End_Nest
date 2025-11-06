@@ -12,7 +12,7 @@ export class AdmissionEnquiryController {
     return await this.admissionEnquiryService.create(createAdmissionEnquiryDto);
   }
 
-  @Get('all')
+  @Get()
   findAll() {
     return this.admissionEnquiryService.findAll();
   }

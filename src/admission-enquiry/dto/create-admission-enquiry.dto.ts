@@ -1,7 +1,4 @@
-import {
-  IsString,
-  IsNotEmpty,
-  IsEmail,
+import {IsString, IsNotEmpty, IsEmail,
   IsOptional,
   IsDateString,
   IsInt,
